@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Art Through Time — Interactive Digital Timeline</title>
+  <meta name="description" content="Explore the evolution of Indian art through centuries of creativity, culture, and history. An interactive digital timeline featuring key artifacts from the Indus Valley to Modern India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ Navigation ═══ -->
+  <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Indian Art Through Time - Home">
+        <span class="nav-logo-icon">🏛️</span>
+        <span class="nav-logo-text">Indian Art Through Time</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#artifacts" class="nav-link">Artifacts</a>
+        <a href="#about" class="nav-link">About</a>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#timeline" class="mobile-link">Timeline</a>
+      <a href="#artifacts" class="mobile-link">Artifacts</a>
+      <a href="#about" class="mobile-link">About</a>
+    </div>
+  </nav>
+
+  <!-- ═══ Hero Section ═══ -->
+  <header id="home" class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content animate-on-scroll">
+      <p class="hero-eyebrow">An Interactive Journey Through India's Artistic Heritage</p>
+      <h1 class="hero-title">Indian Art<br><span class="hero-title-accent">Through Time</span></h1>
+      <p class="hero-subtitle">From ancient civilizations to modern masterpieces — explore the evolution of Indian art through centuries of creativity, culture, and history.</p>
+      <button id="hero-explore-btn" class="hero-cta">
+        Explore the Timeline
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+      </button>
+    </div>
+    <div class="hero-decorative">
+      <div class="hero-art-circle c1"></div>
+      <div class="hero-art-circle c2"></div>
+      <div class="hero-art-circle c3"></div>
+    </div>
+  </header>
+
+  <!-- ═══ Statistics ═══ -->
+  <section id="stats" class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="8">0</span>
+          <span class="stat-label">Historical Periods</span>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="16" data-suffix="+">0</span>
+          <span class="stat-label">Artifacts</span>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="4500" data-suffix="+">0</span>
+          <span class="stat-label">Years of Artistic Heritage</span>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="1">0</span>
+          <span class="stat-label">Interactive Journey</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Timeline Section ═══ -->
+  <section id="timeline" class="timeline-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-eyebrow">Navigate Through History</p>
+        <h2 class="section-title">The Timeline</h2>
+        <p class="section-desc">Click on any period to explore its artifacts and discover the artistic achievements of that era.</p>
+      </div>
+
+      <div class="timeline-wrapper animate-on-scroll">
+        <div class="timeline-track" id="timeline-track">
+          <div class="timeline-line"></div>
+          <div class="timeline-points-container" id="timeline-points"></div>
+        </div>
+      </div>
+
+      <div id="period-info" class="period-info"></div>
+    </div>
+  </section>
+
+  <!-- ═══ How to Explore ═══ -->
+  <section id="how-to-explore" class="how-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-eyebrow">Getting Started</p>
+        <h2 class="section-title">How to Explore</h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-step animate-on-scroll">
+          <div class="how-step-number">1</div>
+          <h3 class="how-step-title">Choose a Period</h3>
+          <p class="how-step-desc">Select a historical period from the interactive timeline above.</p>
+        </div>
+        <div class="how-step animate-on-scroll">
+          <div class="how-step-number">2</div>
+          <h3 class="how-step-title">Browse Artifacts</h3>
+          <p class="how-step-desc">Explore the curated collection of artifacts from that era.</p>
+        </div>
+        <div class="how-step animate-on-scroll">
+          <div class="how-step-number">3</div>
+          <h3 class="how-step-title">Click to Discover</h3>
+          <p class="how-step-desc">Click any artifact card to reveal its rich history and significance.</p>
+        </div>
+        <div class="how-step animate-on-scroll">
+          <div class="how-step-number">4</div>
+          <h3 class="how-step-title">Learn &amp; Explore</h3>
+          <p class="how-step-desc">Discover historical context, artistic techniques, and cultural symbolism.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Artifacts Section ═══ -->
+  <section id="artifacts" class="artifacts-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-eyebrow">The Collection</p>
+        <h2 class="section-title">Artifacts</h2>
+        <p class="section-desc">Explore masterpieces from across 4,500 years of Indian artistic heritage.</p>
+      </div>
+
+      <!-- Search -->
+      <div class="search-wrapper animate-on-scroll">
+        <div class="search-bar">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="search-input" class="search-input" placeholder="Search artifacts, periods, or styles..." aria-label="Search artifacts">
+          <button id="search-clear" class="search-clear" aria-label="Clear search" style="display:none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters-wrapper animate-on-scroll">
+        <div id="filter-buttons" class="filter-buttons" role="group" aria-label="Filter artifacts by period"></div>
+      </div>
+
+      <!-- Results count -->
+      <p id="artifacts-count" class="artifacts-count">16 artifacts found</p>
+
+      <!-- Artifacts Grid -->
+      <div id="artifacts-grid" class="artifacts-grid"></div>
+    </div>
+  </section>
+
+  <!-- ═══ Art Across Time ═══ -->
+  <section id="art-evolution" class="evolution-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-eyebrow">The Big Picture</p>
+        <h2 class="section-title">Art Across Time</h2>
+      </div>
+      <div class="evolution-content animate-on-scroll">
+        <div class="evolution-text">
+          <p>Indian art represents one of the longest continuous artistic traditions in the world, spanning over four and a half millennia. From the sophisticated bronze figurines of the Indus Valley to the bold canvases of modern masters, each period built upon and transformed the artistic legacy of its predecessors.</p>
+          <p>The journey from ancient to modern reveals fascinating continuities: the lost-wax casting technique used in 2500 BCE Mohenjo-daro was perfected by Chola bronze casters two thousand years later. The devotional themes depicted in Gupta-era temple sculptures continued to inspire Rajput painters a millennium afterward. The nationalist spirit of the Bengal School found new expression in the progressive modernism of Husain and Sher-Gil.</p>
+          <p>What makes Indian art unique is its ability to absorb diverse influences — Persian, Central Asian, European — while maintaining a distinctly Indian character. Whether carved in stone, cast in bronze, painted on paper, or rendered on canvas, Indian art consistently addresses the deepest questions of human existence: the nature of the divine, the beauty of the natural world, and the complexity of human emotion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ About Section ═══ -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-eyebrow">About This Project</p>
+        <h2 class="section-title">About</h2>
+      </div>
+      <div class="about-content animate-on-scroll">
+        <div class="about-card">
+          <div class="about-icon">📚</div>
+          <p class="about-text">This interactive timeline is designed as an educational visualization of Indian art history. It connects important artworks and artifacts with the historical periods in which they emerged, allowing learners to explore art through time.</p>
+          <p class="about-text">The project covers eight major periods of Indian art — from the Indus Valley Civilization (c. 2500 BCE) to Modern Indian Art (20th century) — featuring sixteen significant artifacts with detailed historical, artistic, and cultural context.</p>
+          <p class="about-text">Built as an interactive digital prototype, this tool aims to make the rich tapestry of Indian artistic heritage accessible, engaging, and educationally valuable for students, educators, and art enthusiasts alike.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-logo">🏛️</span>
+          <h3 class="footer-title">Indian Art Through Time</h3>
+          <p class="footer-tagline">An interactive journey through India's artistic heritage.</p>
+        </div>
+        <div class="footer-tags">
+          <span class="footer-tag">Educational Prototype</span>
+          <span class="footer-tag">Art History</span>
+          <span class="footer-tag">Interactive Timeline</span>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Indian Art Through Time. Educational use only.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ Artifact Modal ═══ -->
+  <div id="artifact-modal" class="modal" role="dialog" aria-modal="true" aria-label="Artifact details">
+    <div id="modal-overlay" class="modal-overlay"></div>
+    <div class="modal-container">
+      <button id="modal-close" class="modal-close-btn" aria-label="Close modal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
